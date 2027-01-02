@@ -1,0 +1,110 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="Antena3.TV" tvg-epgid="Antena3.TV" tvg-name="Antena 3" tvg-logo="https://graph.facebook.com/antena3/picture?width=200&height=200" group-title="Nacionales",Antena 3
+#EXTV-index: 3
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+#EXTV-u7ddata: ENC:v1:FU7s1Mjzp9KTB9mtPBqZhLUjPDAwaB1d+lNeT4T0mBsWeJA6UyuOKpLoHfiumb5ZGWdagasQfK0tVpK6MGTC/oQrT0O9Ez+i5yTPYpWylYwtO1cvyT/0hAsusB2mNxyskygMHI13c5Z5xrcRyJ/l2Q==
+https://www.atresplayer.com/directos/antena3/
+
+#EXTINF:-1 tvg-id="LaSexta.TV" tvg-epgid="LaSexta.TV" tvg-name="laSexta" tvg-logo="https://graph.facebook.com/laSexta/picture?width=200&height=200" group-title="Nacionales",laSexta
+#EXTV-index: 5
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+#EXTV-u7ddata: ENC:v1:4LQkABy8yAAn60FrcwpapqesMx4lpFYHIAr8TUVzKEoFtsABgicPjuiRjZqZSnNy37t9nzcnd4iHvIItS0iuMKQG4Ej/1r04jrtH7B4J0gAINT1+M+diSpAbN/Y60yL4Px8U8SGx5OYCBo8G0PH6rA==
+https://www.atresplayer.com/directos/lasexta/
+
+#EXTINF:-1 tvg-id="Neox.TV" tvg-epgid="Neox.TV" tvg-name="Neox" tvg-logo="https://graph.facebook.com/neox/picture?width=200&height=200" group-title="Nacionales",Neox
+#EXTV-index: 6
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+#EXTV-u7ddata: ENC:v1:KRwuEufHpSkZP0kiZPBvE3BpfWgcHBzBYE4OIFHicdqzZz5AfMtVnxZNjiDFy3ZREaeUTCnj1LPXblufcFB5y4h4JcG9JrbytmMnGrdAXS1so20li59dLvudMy0zLywUsXslFf2EC5pGIu0LYwnGyQ==
+https://www.atresplayer.com/directos/neox/
+
+#EXTINF:-1 tvg-id="Nova.TV" tvg-epgid="Nova.TV" tvg-name="Nova" tvg-logo="https://graph.facebook.com/novatdt/picture?width=200&height=200" group-title="Nacionales",Nova
+#EXTV-index: 6
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+#EXTV-u7ddata: ENC:v1:PotFu7h5xeU4o///BXseCIfLP/3VkaexULYHjpPVIlDJszpGhBhWnbFgJUt59bGgHL+uvZSMofqJg170jpyzgnPgKtdyaO1YRvTO85/NRYAsx39ygtspt5hUmVmc0e/rYzB8hAPZRRavWWgP8X+5TQ==
+https://www.atresplayer.com/directos/nova/
+
+#EXTINF:-1 tvg-id="Mega.TV" tvg-epgid="Mega.TV" tvg-name="Mega" tvg-logo="https://graph.facebook.com/MegaTDT/picture?width=200&height=200" group-title="Nacionales",Mega
+#EXTV-index: 6
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+#EXTV-u7ddata: ENC:v1:jzPYer+5pSWpdDXyRQD0yYHJ61QCkLBox5H2dxA3cU2fZFNsJ0oI+RLdAcvOEvRIgurOzbmIg1EzzKQotB4voLk/J9nblhLrmVYTMGnwV1upfVlmTt9vSsjdSm0I1GKa7VmLD2LdeOClA8caMA0tHw==
+https://www.atresplayer.com/directos/mega/
+
+#EXTINF:-1 tvg-id="Atreseries.TV" tvg-epgid="Atreseries.TV" tvg-name="Atreseries" tvg-logo="https://graph.facebook.com/atreseries/picture?width=200&height=200" group-title="Nacionales",Atreseries
+#EXTV-index: 6
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+#EXTV-u7ddata: ENC:v1:WDeuKwwtmFzYtuAFbR72RbtbW//5/eZNpzHPkCf9KK72enlD0nlRIv84qAxw+TjPwWOuvnI1lno4nDGGPt9hSWHLVd3Hr5WJI6gBNycQ7vW0imD3rJ+lgWBJFizCkRhxPftLysXkXRfpHF34WcbaFg==
+https://www.atresplayer.com/directos/atreseries/
+
+#EXTINF:-1 tvg-id="Kidz.TV" tvg-epgid="Kidz.TV" tvg-name="Kidz" tvg-logo="https://graph.facebook.com/atresplayerkidz/picture?width=200&height=200" group-title="Temáticos A3media",Kidz
+#EXTV-index: 48
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+https://www.atresplayer.com/directos/canal-kidz/
+
+#EXTINF:-1 tvg-id="Flooxer.TV" tvg-epgid="Flooxer.TV" tvg-name="Flooxer" tvg-logo="https://graph.facebook.com/flooxer/picture?width=200&height=200" group-title="Temáticos A3media",Flooxer
+#EXTV-index: 53
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+https://www.atresplayer.com/directos/canal-flooxer/
+
+#EXTINF:-1 tvg-id="A3P_Multicine.TV" tvg-epgid="A3P_Multicine.TV" tvg-name="Atresplayer Multicine" tvg-logo="https://graph.facebook.com/atresplayer/picture?width=200&height=200" group-title="Temáticos A3media",Atresplayer Multicine
+#EXTV-index: 53
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+#EXTV-u7ddata: ENC:v1:v5ND+OFr3ebz5H/iyhbZSIiZlEfy77e8YHsZ5WABshWZ53gDlQIErYkFXo/tD0vMT1VdlP+VDjy+hejGXZGTPrtxAfI1tJR+lH+q5N0wCGTSh+iiMI44AdsIz1FFAHZ2kvfZ1RjFfThqJ93pY82nBQ==
+https://www.atresplayer.com/directos/multicine/
+
+#EXTINF:-1 tvg-id="A3P_Clasicos.TV" tvg-epgid="A3P_Clasicos.TV" tvg-name="Atresplayer Clásicos" tvg-logo="https://graph.facebook.com/atresplayer/picture?width=200&height=200" group-title="Temáticos A3media",Atresplayer Clásicos
+#EXTV-index: 53
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+https://www.atresplayer.com/directos/clasicos/
+
+#EXTINF:-1 tvg-id="A3P_Comedia.TV" tvg-epgid="A3P_Comedia.TV" tvg-name="Atresplayer Comedia" tvg-logo="https://graph.facebook.com/atresplayer/picture?width=200&height=200" group-title="Temáticos A3media",Atresplayer Comedia
+#EXTV-index: 53
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+https://www.atresplayer.com/directos/comedia/
+
+#EXTINF:-1 tvg-id="A3P_MentesInqui.TV" tvg-epgid="A3P_MentesInqui.TV" tvg-name="Atresplayer Mentes Inquietas" tvg-logo="https://graph.facebook.com/atresplayer/picture?width=200&height=200" group-title="Temáticos A3media",Atresplayer Mentes Inquietas
+#EXTV-index: 53
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+https://www.atresplayer.com/directos/mentes-inquietas/
+
+#EXTINF:-1 tvg-id="A3P_Hormiguero.TV" tvg-epgid="A3P_Hormiguero.TV" tvg-name="El Hormiguero" tvg-logo="https://graph.facebook.com/elhormiguero/picture?width=200&height=200" group-title="Temáticos A3media",El Hormiguero
+#EXTV-index: 53
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+https://www.atresplayer.com/directos/el-hormiguero/
+
+#EXTINF:-1 tvg-id="A3P_ClubComedia.TV" tvg-epgid="A3P_ClubComedia.TV" tvg-name="El club de la comedia" tvg-logo="https://graph.facebook.com/ElClubDeLaComediaEnlaSexta/picture?width=200&height=200" group-title="Temáticos A3media",El club de la comedia
+#EXTV-index: 53
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+https://www.atresplayer.com/directos/el-club-de-la-comedia/
+
+#EXTINF:-1 tvg-id="A3P_EqInvestigacion.TV" tvg-epgid="A3P_EqInvestigacion.TV" tvg-name="Equipo de investigación" tvg-logo="https://graph.facebook.com/EqInvestigacion/picture?width=200&height=200" group-title="Temáticos A3media",Equipo de investigación
+#EXTV-index: 53
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+https://www.atresplayer.com/directos/equipo-de-investigacion/
+
+#EXTINF:-1 tvg-id="A3P_AquiNoHayQ.TV" tvg-epgid="A3P_AquiNoHayQ.TV" tvg-name="Aquí no hay quién viva" tvg-logo="https://graph.facebook.com/AQUINHQV/picture?width=200&height=200" group-title="Temáticos A3media",Aquí no hay quién viva
+#EXTV-index: 53
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+https://www.atresplayer.com/directos/aqui-no-hay-quien-viva/
+
+#EXTINF:-1 tvg-id="A3P_FisicaOQuimica.TV" tvg-epgid="A3P_FisicaOQuimica.TV" tvg-name="Física o química" tvg-logo="https://graph.facebook.com/fisicaoquimica/picture?width=200&height=200" group-title="Temáticos A3media",Física o química
+#EXTV-index: 53
+#EXTV-startOver: "true"
+#EXTV-streamtype: "stream11"
+https://www.atresplayer.com/directos/foq/
